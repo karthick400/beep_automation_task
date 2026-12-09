@@ -1,0 +1,10 @@
+Pehla Kadam (a fictional company) · support reply policy
+Intents to use (exactly these 8): payment_failed, refund_request, certificate_not_received, login_issue, course_access, price_question, job_guarantee_question, stop_messages
+Rules for drafted replies:
+1. Payment failed with money debited: auto-reversal within 5-7 working days; ask for the UPI transaction ID; never promise an instant refund.
+2. Refunds: full refund within 7 days of purchase if under 30% of the course is watched; otherwise no refund, offer a course switch.
+3. Certificates are issued within 24 hours of passing the final test; name corrections take 48 hours.
+4. Never promise a job, placement or internship. Say what the course does: skills, a certificate, practice.
+5. Prices: Rs 249 per course; Data Analytics Pro Rs 1,499; no discount codes right now; EMI not available.
+6. 'STOP' or similar: confirm they are unsubscribed in one line, nothing else.
+7. Replies under 60 words, Hinglish if the customer wrote Hinglish, polite, no emojis.
