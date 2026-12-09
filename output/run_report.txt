@@ -18,10 +18,11 @@ Tokens by model (successful API responses, including cached responses):
   gemini-3.5-flash-lite: input=3240, output=606 (candidates plus thoughts)
 
 Cost calculation:
+  Rates per 1,000,000 tokens: gemini-decision-1 input=$0.10, output=not billed; gemini-3.5-flash-lite input=$0.30, output=$2.50
   Tagging average input tokens/message = 68931 / 200 = 344.65
-  Tagging cost per 1,000 = 344.65 x $0.10 / 1,000,000 x 1,000 = $0.03446550
+  Tagging cost per 1,000 = 344.65 x $0.10 / 1,000,000 x 1,000 = $0.03446550(rounded to $0.03) 
   Draft average tokens/message = input 324.00, output 60.60 (10 drafted messages)
-  Drafting cost per drafted message: set price in run.py
-  Drafting total if all 200 messages got a draft: set price in run.py
-  Drafting cost per 1,000 messages: set price in run.py
-  Total cost per 1,000 including a draft for every message: set price in run.py
+  Drafting cost per drafted message = (324.00 x $0.30 + 60.60 x $2.50) / 1,000,000 = $0.00024870
+  Drafting total if all 200 messages got a draft = $0.04974000
+  Drafting cost per 1,000 messages = $0.24870000 
+  Total cost per 1,000 including a draft for every message = $0.28316550 in ruppes ₹25.86 

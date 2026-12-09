@@ -1,6 +1,6 @@
 # Support message tagging and reply drafts
 
-This project uses Gemini Decision 1 to tag 200 English or Hinglish support
+This project was developed for the hiring process in the beep team. It uses Gemini Decision 1 to tag 200 English or Hinglish support
 messages into eight intents, then drafts replies for 10 selected messages
 using the reply policy in `reply_policy.txt`. It reports token use and the
 estimated cost per 1,000 messages.
@@ -13,7 +13,6 @@ estimated cost per 1,000 messages.
 - `output/tagged_replies.csv` - message ID, intent, and selected draft replies.
 - `output/details.csv` - message-level tags, confidence, review flags, and drafts.
 - `output/run_report.txt` - intent counts, API errors, token totals, and cost math.
-- `api_cache.json` - successful API results, cached per step and message ID.
 - `requirements.txt` - the Python package dependencies.
 - `.env.example` - example API key setting; copy this to `.env`.
 - `.gitignore` - excludes the API key, cache, and generated output.

@@ -365,6 +365,10 @@ def format_usd(amount):
     return f"${amount:.8f}"
 
 
+def format_token_price(price):
+    return "not set" if price is None else f"${price:.2f}"
+
+
 def write_report(messages, rows_by_id, draft_ids, cache, api_errors):
     intent_counts = {intent: 0 for intent in INTENTS}
     review_count = 0
@@ -414,6 +418,12 @@ def write_report(messages, rows_by_id, draft_ids, cache, api_errors):
             ),
             "",
             "Cost calculation:",
+            (
+                f"  Rates per 1,000,000 tokens: {DECISION_MODEL} input="
+                f"${PRICE_DECISION_IN_PER_M:.2f}, output=not billed; "
+                f"{TEXT_MODEL} input={format_token_price(PRICE_TEXT_IN_PER_M)}, "
+                f"output={format_token_price(PRICE_TEXT_OUT_PER_M)}"
+            ),
             (
                 f"  Tagging average input tokens/message = {decision_tokens} / "
                 f"{len(messages)} = {average_decision_input:.2f}"
